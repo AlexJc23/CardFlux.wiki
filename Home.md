@@ -4,7 +4,7 @@
 
 * Read Me: [README.md](https://github.com/AlexJc23/CardFlux/wiki/CardFlux-ReadMe.md)
 
-* DB Schema: 
+* DB Schema: [Schema](https://github.com/AlexJc23/CardFlux/wiki/DB-Schema)
 
 * Wireframes:
 
